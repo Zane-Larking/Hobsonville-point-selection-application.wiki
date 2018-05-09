@@ -5,11 +5,15 @@ General description of the programming language we are going be using:
 https://www.youtube.com/watch?v=7fQWGzMVGug
 
 General HTML and CSS courses:  
+[HTML and CSS course - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-css)  
 [HTML and CSS course - by mmtuts](https://www.youtube.com/watch?v=pm5OVxpul48&list=PL0eyrZgxdwhwNC5ppZo_dYGVjerQY3xYU)
 
 General JavaScript courses:  
+[JavaScript coursse - Khan academy](https://www.khanacademy.org/computing/computer-programming/programming)
+[JavaScript coursse - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-css-js)  
 [JavaScript course - by mmtuts](https://www.youtube.com/watch?v=qxj8xwbIxHQ&list=PL0eyrZgxdwhwSYSCktL609HxyXBalX2J_)  
 [Advanced JavaScript course - by mmtuts](https://www.youtube.com/watch?v=ItYye9h_RXg&list=PL0eyrZgxdwhxNGMWROnaY35NLyEjTqcgB)  
+[JQury course - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-js-jquery)  
 [JQury course - by mmtuts](https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n)  
 [JavaScript playlist - by FunFunFunctions](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q/playlists)  
 
@@ -17,6 +21,5 @@ General PHP courses:
 [PHP course (comprehensive) - by mmtuts](https://www.youtube.com/watch?v=qVU3V0A05k8&list=PL0eyrZgxdwhwBToawjm9faF1ixePexft-)  
 [OOP PHP course - by mmtuts](https://www.youtube.com/watch?v=8DjzIuu49Rk&list=PL0eyrZgxdwhypQiZnYXM7z7-OTkcMgGPh)  
 
-
-
-
+General SQL courses:  
+[SQL course - Khan academy](https://www.khanacademy.org/computing/computer-programming/sql)
