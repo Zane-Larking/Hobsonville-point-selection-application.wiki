@@ -1,3 +1,10 @@
+# Important documentation
+[W3School](https://www.w3schools.com/default.asp)  
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Details_of_the_Object_Model#Class-based_vs._prototype-based_languages)
+
+- ### Miscellaneous sources
+[Unicode characters for key stroke events](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
+# Video sources
 General programming guide:  
 [New to Web development - by mmtuts](https://www.youtube.com/watch?v=vR_qBLrB08Q&list=PL0eyrZgxdwhxzaMMz-0XBU9nPHFBfPYfR)
 
