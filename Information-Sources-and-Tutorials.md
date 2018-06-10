@@ -24,9 +24,9 @@ General JavaScript courses:
 [JavaScript coursse - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-css-js)  
 [JavaScript course - by mmtuts](https://www.youtube.com/watch?v=qxj8xwbIxHQ&list=PL0eyrZgxdwhwSYSCktL609HxyXBalX2J_)  
 [Advanced JavaScript course - by mmtuts](https://www.youtube.com/watch?v=ItYye9h_RXg&list=PL0eyrZgxdwhxNGMWROnaY35NLyEjTqcgB)  
-- JQury  
-[JQury course - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-js-jquery)  
-[JQury course - by mmtuts](https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n)  
+- JQuery  
+[JQuery course - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-js-jquery)  
+[JQuery course - by mmtuts](https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n)  
 [JavaScript playlist - by FunFunFunctions](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q/playlists)  
 
 General PHP courses:  
