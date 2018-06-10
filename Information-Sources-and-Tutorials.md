@@ -20,8 +20,8 @@ General HTML and CSS courses:
 [HTML and CSS course - by mmtuts](https://www.youtube.com/watch?v=pm5OVxpul48&list=PL0eyrZgxdwhwNC5ppZo_dYGVjerQY3xYU)
 
 General JavaScript courses:  
-[JavaScript coursse - Khan academy](https://www.khanacademy.org/computing/computer-programming/programming)  
-[JavaScript coursse - Khan academy](https://www.khanacademy.org/computing/computer-programming/html-css-js)  
+[JavaScript course (basic JavaScript within a Prcessing JS environment) - Khan academy ](https://www.khanacademy.org/computing/computer-programming/programming)  
+[JavaScript course (adding interactivity to a web page) - Khan academy ](https://www.khanacademy.org/computing/computer-programming/html-css-js)  
 [JavaScript course - by mmtuts](https://www.youtube.com/watch?v=qxj8xwbIxHQ&list=PL0eyrZgxdwhwSYSCktL609HxyXBalX2J_)  
 [Advanced JavaScript course - by mmtuts](https://www.youtube.com/watch?v=ItYye9h_RXg&list=PL0eyrZgxdwhxNGMWROnaY35NLyEjTqcgB)  
 - JQuery  
