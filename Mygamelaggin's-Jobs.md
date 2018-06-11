@@ -1,6 +1,8 @@
-Roles: <br>
-The interactivity of the webpage, requiring the following:  
-*  PHP <br>
-*  JavaScript <br>
+# Mygamelaggin
+## Roles: 
+The overall interactivity of the webpage, requiring the following skills:  
+*  HTML
+*  PHP
+*  JavaScript
 
 
