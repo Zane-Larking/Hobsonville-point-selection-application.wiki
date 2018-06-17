@@ -35,3 +35,15 @@ General PHP courses:
 
 General SQL courses:  
 [SQL course - Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql)
+
+## Useful Sites
+### Colours
+- [Coolors](https://coolors.co/)
+- [Colorhunt](https://colorhunt.co/)
+
+### Cheat Sheets
+- https://docs.emmet.io/cheat-sheet/
+- http://www.dnawebagency.com/ternary-operator/
+- https://devhints.io/
+
+
