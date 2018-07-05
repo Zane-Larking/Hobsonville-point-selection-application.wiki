@@ -9,8 +9,9 @@
 - ### Miscellaneous sources
 [Unicode characters for key stroke events](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 # Video sources
-Usung Github
-[Git Tutorial - Learn Command-line Git & GitHub](https://www.youtube.com/watch?v=9GKpbI1siow&list=PLpcSpRrAaOarEpNz71TSfNVd0eQmsZSgN)
+Using Github  
+[Git Tutorial - Learn Command-line Git & GitHub](https://www.youtube.com/watch? 
+ v=9GKpbI1siow&list=PLpcSpRrAaOarEpNz71TSfNVd0eQmsZSgN)
 General programming guide:  
 [New to Web development - by mmtuts](https://www.youtube.com/watch?v=vR_qBLrB08Q&list=PL0eyrZgxdwhxzaMMz-0XBU9nPHFBfPYfR)
 
